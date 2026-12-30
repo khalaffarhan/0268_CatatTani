@@ -8,4 +8,10 @@ sealed interface ApiResult<out T> {
         val message: String
     ) : ApiResult<T>
 
-    
+    data class Error(
+        val message: String,
+        val httpCode: Int? = null,
+        // Pesan validasi per kolom, contoh: "email" -> "Email sudah terdaftar"
+        val fieldErrors: Map<String, String> = emptyMap()
+    ) : ApiResult<Nothing>
+}

@@ -31,7 +31,7 @@ app/src/main/java/com/example/frontend/
 
 ## Cara Menjalankan
 
-1. Jalankan dulu backend Catat Tani: [isi link repository backend]
+1. Jalankan dulu backend Catat Tani: https://github.com/khalaffarhan/0268_API_CatatTani.git
 2. Buka proyek ini di Android Studio dan tunggu Gradle Sync selesai.
 3. Tekan **Run** pada emulator atau HP dengan minimal Android 7.0 (API 24).
 
